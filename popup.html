@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lead Finder V3</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header><div class="logo">LF</div><div><h1>Lead Finder <span>V3</span></h1><p>Automatic hybrid business discovery</p></div><button id="settingsBtn" class="gear" title="Settings">⚙</button></header>
+<main>
+<section class="panel">
+  <label for="keyword">Business keyword</label><input id="keyword" placeholder="e.g. Solar energy manufacturers" value="Solar energy manufacturers">
+  <label for="location">City / location</label><input id="location" placeholder="e.g. Chennai, Tamil Nadu" value="Chennai, Tamil Nadu">
+  <button id="start" class="primary">Start automatic lead generation</button>
+  <p class="hint">Enter only a keyword and location. The extension searches OpenStreetMap data and researches public company websites.</p>
+</section>
+<section class="progress panel">
+  <div class="row"><b id="stage">Ready</b><span id="percent">0%</span></div>
+  <div class="bar"><div id="barFill"></div></div>
+  <p id="status">Waiting for your search.</p>
+  <button id="stop" class="stop" hidden>Stop search</button>
+</section>
+<section class="stats">
+ <div><strong id="total">0</strong><small>Total saved</small></div>
+ <div><strong id="verified">0</strong><small>Has phone or email</small></div>
+ <div><strong id="last">0</strong><small>New this search</small></div>
+</section>
+<section class="panel">
+ <div class="row"><h2>Collected leads</h2><button id="clear" class="textbtn">Clear all</button></div>
+ <input id="filter" placeholder="Filter saved companies…" class="filter">
+ <div id="leads" class="leads"><p class="empty">No leads yet.</p></div>
+ <button id="export" class="export">Download Excel (.xlsx)</button>
+</section>
+<section class="foot">Data sources: OpenStreetMap contributors and public company websites. Results may be incomplete; verify contacts before outreach. OSM attribution is required.</section>
+</main>
+<script src="xlsx.js"></script><script src="popup.js"></script>
+</body></html>

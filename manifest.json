@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Lead Finder V3 - Automatic Hybrid",
+  "version": "3.0.0",
+  "description": "Automatic business discovery from OpenStreetMap and public company website contact research.",
+  "action": {"default_popup": "popup.html", "default_title": "Lead Finder V3"},
+  "permissions": ["storage", "downloads"],
+  "host_permissions": [
+    "https://overpass-api.de/*",
+    "https://ovp.dresel.systems/*",
+    "https://*.openstreetmap.org/*",
+    "https://*/*",
+    "http://*/*"
+  ]
+}

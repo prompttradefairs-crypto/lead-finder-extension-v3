@@ -1,0 +1,1 @@
+(async()=>{const k=document.getElementById('googleKey');const d=await chrome.storage.local.get({googleKey:''});k.value=d.googleKey;document.getElementById('save').onclick=async()=>{await chrome.storage.local.set({googleKey:k.value.trim()});document.getElementById('msg').textContent='Settings saved.';};})();
